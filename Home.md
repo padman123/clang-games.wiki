@@ -14,11 +14,21 @@ This tool detects code duplication. Not only obvious duplication but also  hidde
   - if no function available proposing new function encapsulating that code
 
 # First implementation
-Goal: detecting if implemented new function could be simplified by already available functions
-- Input1: project -> output1: DB with available functions
+Goal: detecting if implemented function could be simplified by already available functions
+- Input: project
 - parsing project and breaking down into smallest functions
- - smallest functions are primitives, operator calls,  external libaries
-
+  - smallest functions are primitive operator calls, and calls to external libaries
+- store functions raw data as sum of smallest functions
+- sorting functions by 
+  - input/output type
+  - number of operations
+- Input2: select available function containing code that could be replaced by calling already existing functions 
+- Search for duplication:
+  - search for same operations (same input/output and operations)
+  - split into pairs. Search for functions made out of operations pairs
+  - split into sum of three operations. Search ...
+  - split into sum of ...
+- output replacement reducing highest number of lost operations
 
 ## Stretch
 - propose names by machine learning out of names of called functions, arguments and function names called with the result
