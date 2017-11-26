@@ -12,6 +12,14 @@ This tool detects code duplication. Not only obvious duplication but also  hidde
 - for duplicated code
   - replace with already existing function summarizing code
   - if no function available proposing new function encapsulating that code
+
+# First implementation
+Goal: detecting if implemented new function could be simplified by already available functions
+- Input1: project -> output1: DB with available functions
+- parsing project and breaking down into smallest functions
+ - smallest functions are primitives, operator calls,  external libaries
+
+
 ## Stretch
 - propose names by machine learning out of names of called functions, arguments and function names called with the result
 
