@@ -7,9 +7,9 @@ This tool detects code duplication. Not only obvious duplication but also  hidde
 - parsing source to find similar code
  - input: header with methods to find
  - for each method:
-  - break down to smallest level ("inline" every function call). This allow to find duplications
-  - find similar code
-- for similar code
+  - break down to smallest level ("inline" every function call). This allow to find duplications.
+  - find duplicated code
+- for duplicated code
   - replace with already existing function summarizing code
   - if no function available proposing new function encapsulating that code
 ## Stretch
